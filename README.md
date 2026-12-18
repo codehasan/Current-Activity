@@ -132,7 +132,7 @@ screen recording or screenshot of the problem.
 
 1. You need to enable developer options in Settings. If you don't know how to do it, search on
    Google.
-2. Open developer options, scroll down untill you see "Allow screen overlays on settings".
+2. Open developer options, scroll down until you see "Allow screen overlays on settings".
 3. Enable that option. Then close Current Activity and reopen to apply the changes.
 
 Watch this video for more help - [YouTube](https://youtube.com/shorts/0zE2uj5-Dcg)
